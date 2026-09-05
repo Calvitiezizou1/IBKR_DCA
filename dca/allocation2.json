@@ -1,0 +1,9 @@
+{
+  "VWCE": {"weight": 0.67, "exchange": "IBIS2", "currency": "EUR"},
+  "ASML": {"weight": 0.10, "exchange": "AEB", "currency": "EUR"},
+  "PLTR": {"weight": 0.05, "exchange": "SMART", "currency": "USD"},
+  "U3O8": {"weight": 0.05, "exchange": "IBIS2", "currency": "EUR"},
+  "SMR": {"weight": 0.03, "exchange": "SMART", "currency": "USD"},
+  "HO": {"weight": 0.07, "exchange": "SMART", "currency": "EUR"},
+  "CI2": {"weight": 0.05, "exchange": "SBF", "currency": "EUR"}
+}

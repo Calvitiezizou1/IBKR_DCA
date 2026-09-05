@@ -1,0 +1,19 @@
+{
+  "HO": {"weight": 0.14, "exchange": "SMART", "currency": "EUR"},
+  "ASML": {"weight": 0.12, "exchange": "AEB", "currency": "EUR"},
+  "UBS": {"weight": 0.08, "exchange": "SMART", "currency": "USD"},
+  "XOM": {"weight": 0.06, "exchange": "SMART", "currency": "USD"},
+
+  "PLTR": {"weight": 0.08, "exchange": "SMART", "currency": "USD"},
+  "VRT": {"weight": 0.07, "exchange": "SMART", "currency": "USD"},
+  "CRWD": {"weight": 0.07, "exchange": "SMART", "currency": "USD"},
+  "NVO": {"weight": 0.06, "exchange": "SMART", "currency": "USD"} ,
+  "CI2": {"weight": 0.08, "exchange": "SBF", "currency": "EUR"},
+  "CCJ": {"weight": 0.05, "exchange": "SMART", "currency": "USD"},
+  "U3O8": {"weight": 0.05, "exchange": "IBIS2", "currency": "EUR"},
+  "SMR": {"weight": 0.03, "exchange": "SMART", "currency": "USD"},
+
+  "RKLB": {"weight": 0.05, "exchange": "SMART", "currency": "USD"},
+  
+  "CAC": {"weight": 0.06, "exchange": "SMART", "currency": "EUR"}
+}

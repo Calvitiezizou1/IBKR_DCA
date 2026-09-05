@@ -1,0 +1,1 @@
+  "URNM": {"weight": 0.05, "exchange": "SMART", "currency": "USD"},
